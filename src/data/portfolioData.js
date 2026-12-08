@@ -189,6 +189,19 @@ export const projects = [
     },
     isFlagship: false,
   },
+  {
+    id: "project-three",
+    number: "03",
+    badge: null,
+    title: "HappyBites – Food Delivery Web Application",
+    description: "Java-based food delivery web application allowing users to explore restaurants, browse food menus, manage shopping carts, and place orders with user authentication and order history.",
+    techTags: ["Java", "Jakarta Servlets", "JSP", "JDBC", "MySQL", "HTML", "CSS", "JavaScript"],
+    links: {
+      github: "https://github.com/edigayugandhar/HappyBites",
+      demo: "https://foodapplication-alpha.vercel.app/",
+    },
+    isFlagship: false,
+  },
 ];
 
 export const certificates = {
