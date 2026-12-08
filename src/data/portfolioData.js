@@ -198,7 +198,7 @@ export const projects = [
     techTags: ["Java", "Jakarta Servlets", "JSP", "JDBC", "MySQL", "HTML", "CSS", "JavaScript"],
     links: {
       github: "https://github.com/edigayugandhar/HappyBites",
-      demo: "https://foodapplication-alpha.vercel.app/",
+      demo: "",
     },
     isFlagship: false,
   },
