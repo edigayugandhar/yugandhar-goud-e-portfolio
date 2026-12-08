@@ -171,7 +171,7 @@ export const projects = [
     description: "Java-based e-commerce platform implementing product browsing, user authentication, shopping cart, and order management using JDBC, Servlets, and MySQL deployed on Apache Tomcat.",
     techTags: ["Java", "JDBC", "MySQL", "JSP", "Servlets", "Apache Tomcat"],
     links: {
-      github: "https://github.com/edigayugandhargoud-gif/ecommerce-fashion-store",
+      github: "https://github.com/edigayugandhar/MiniShop-Ecommerce",
       demo: "",
     },
     isFlagship: true,
