@@ -184,7 +184,7 @@ export const projects = [
     description: "Hospital appointment management system featuring role-based access control for Admin and Patient modules, REST API integration, and SQLite database normalization.",
     techTags: ["REST APIs", "JavaScript", "HTML", "CSS", "SQLite"],
     links: {
-      github: "https://github.com/edigayugandhargoud-gif/medicore-dashboard",
+      github: "https://github.com/edigayugandhar/medical-dashboard/tree/medicore-rebuild",
       demo: "",
     },
     isFlagship: false,
